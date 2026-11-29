@@ -15,7 +15,7 @@ Também venho explorando desenvolvimento web, automação de pipelines CI/CD com
 
 ## 🌐 Conecte-se comigo
 
-- 💼 LinkedIn: [Arthur Rodriguês](www.linkedin.com/in/arthur-rodrigues1)
+- 💼 LinkedIn: [Arthur Rodrigues](www.linkedin.com/in/arthur-rodrigues1)
 
 ---
 
