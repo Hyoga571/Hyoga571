@@ -13,17 +13,9 @@ Tenho experiência acadêmica e prática no desenvolvimento de aplicações Andr
 Também venho explorando desenvolvimento web, automação de pipelines CI/CD com GitHub Actions e testes automatizados utilizando Python e JavaScript.
 
 
-## 📊 Estatísticas do GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 🌐 Conecte-se comigo
 
-- 💼 LinkedIn: [Adicione seu LinkedIn aqui](https://www.linkedin.com/)
+- 💼 LinkedIn: [Arthur Rodriguês](www.linkedin.com/in/arthur-rodrigues1)
 
 ---
 
@@ -55,4 +47,4 @@ Git • GitHub • GitHub Actions • VS Code • Android Studio
 
 ## ✨ Obrigado por visitar meu perfil!
 
-Explore meus repositórios e acompanhe meus projetos e aprendizados. Fique à vontade para se conectar comigo!
+Explore meus repositórios e fique de olho no que vem por aí. Fique à vontade para entrar em contato comigo!
