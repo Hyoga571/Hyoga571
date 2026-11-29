@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="Banner_Git.png" width="100%" alt="Banner Arthur Rodrigues">
+</div>
+
 # 👋 Olá! Eu sou Arthur Rodrigues
 
 ### 💻 Desenvolvedor de Software em formação | 🚀 Construindo projetos e explorando novas tecnologias
