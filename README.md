@@ -109,8 +109,8 @@ Projeto voltado à implementação de uma pipeline de integração contínua, co
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Hyoga571&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hyoga571&layout=compact&theme=tokyonight&hide_border=true">
 </div>
 
 ---
