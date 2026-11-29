@@ -1,66 +1,132 @@
+ 
 <div align="center">
-  <img src="Banner_Git.png" width="100%" alt="Banner Arthur Rodrigues">
+  <img src="./Banner_Git.png" width="100%" alt="Banner Arthur Rodrigues">
+
+  <h1>👋 Olá! Eu sou Arthur Rodrigues</h1>
+
+  <h3>💻 Desenvolvedor de Software em formação | 🚀 Construindo projetos e explorando novas tecnologias</h3>
+
+  <p>
+    <a href="https://www.linkedin.com/in/arthur-rodrigues1">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    </a>
+    <a href="mailto:ar8514490@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    </a>
+    <a href="https://github.com/SEU_USUARIO">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    </a>
+  </p>
 </div>
 
-# 👋 Olá! Eu sou Arthur Rodrigues
+---
 
-### 💻 Desenvolvedor de Software em formação | 🚀 Construindo projetos e explorando novas tecnologias
+## 🧑‍💻 Sobre mim
+
+- 🎓 Estudante de **Desenvolvimento de Sistemas Multiplataforma**.
+- 📱 Desenvolvo aplicações Android utilizando Kotlin, XML e SQLite.
+- 🌐 Tenho interesse em desenvolvimento web e automação de processos.
+- ⚙️ Estudando integração contínua e entrega contínua (CI/CD) com GitHub Actions.
+- 🧪 Explorando testes automatizados com Python e JavaScript.
+- 🚀 Sempre buscando aprender novas tecnologias e desenvolver projetos que resolvam problemas reais.
 
 ---
 
-## 🚀 Sobre mim
+## 💻 Tecnologias e ferramentas
 
-Sou estudante de **Desenvolvimento de Sistemas Multiplataforma**, com foco na criação de aplicações robustas e automação de processos.
+### Linguagens de programação
 
-- 📱 **Mobile:** Experiência acadêmica e prática no desenvolvimento de aplicações Android com **Kotlin**, construção de interfaces em **XML** e persistência local com **SQLite**.
-- 🌐 **Web & Automação:** Explorando desenvolvimento web, pipelines de **CI/CD com GitHub Actions** e testes automatizados utilizando **Python** e **JavaScript**.
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="45" alt="Kotlin">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" alt="Python">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" alt="JavaScript">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" alt="C">
+</p>
+
+### Desenvolvimento web e mobile
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="45" alt="Android">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" alt="HTML5">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" alt="CSS3">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xml/xml-original.svg" width="45" alt="XML">
+</p>
+
+### Banco de dados
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="45" alt="SQLite">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" alt="MySQL">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="45" alt="Supabase">
+</p>
+
+### Ferramentas e DevOps
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" alt="Git">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" alt="GitHub">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="45" alt="Android Studio">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" alt="Visual Studio Code">
+</p>
+
+---
+
+## 🚀 Projetos em destaque
+
+### 💰 KOIN — Controle financeiro pessoal
+
+Aplicativo Android desenvolvido para auxiliar no gerenciamento de finanças pessoais, permitindo acompanhar receitas, despesas e metas financeiras.
+
+**Tecnologias:** Kotlin, XML, SQLite e Room.
+
+<a href="https://github.com/Hyoga571/KOIN">
+  <img src="https://img.shields.io/badge/Ver%20projeto-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto KOIN">
+</a>
+
+### ⚙️ DevPipeline — Automação de pipeline CI/CD
+
+Projeto voltado à implementação de uma pipeline de integração contínua, com validação automatizada de arquivos, execução de testes e processo de deploy utilizando GitHub Actions.
+
+**Tecnologias:** Python, JavaScript, Jest, Node.js e GitHub Actions.
+
+<a href="https://github.com/Hyoga571/DevPipeline">
+  <img src="https://img.shields.io/badge/Ver%20projeto-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto DevPipeline">
+</a>
 
 ---
 
-## 🛠️ Stack Tecnológica
-
-### 💻 Linguagens
-![Kotlin](https://img.shields.io/badge/Kotlin-0D1117?style=flat-square&logo=kotlin&logoColor=7F52FF)
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=A8B9CC)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=4479A1)
-
-### 🎨 Frontend & Mobile
-![Android](https://img.shields.io/badge/Android-0D1117?style=flat-square&logo=android&logoColor=3DDC84)
-![XML](https://img.shields.io/badge/XML-0D1117?style=flat-square&logo=xml&logoColor=FF6600)
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=1572B6)
-
-### 🗄️ Bancos de Dados
-![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=003B57)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1)
-![Supabase](https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=3ECF8E)
-
-### 🧰 Ferramentas & DevOps
-![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=github-actions&logoColor=2088FF)
-![Android Studio](https://img.shields.io/badge/Android_Studio-0D1117?style=flat-square&logo=android-studio&logoColor=3DDC84)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visual-studio-code&logoColor=007ACC)
-
----
-
-## 📂 Projetos em destaque
-
-- **[KOIN](https://github.com/Hyoga571/KOIN)** — Aplicativo Android de controle financeiro pessoal desenvolvido com Kotlin e SQLite.
-- **[DevPipeline](https://github.com/Hyoga571/DevPipeline)** — Projeto de automação de pipelines CI/CD com GitHub Actions, Python e JavaScript.
-- **gym_control** *(repositório privado)* — Sistema multiplataforma de gerenciamento de academia *(publicação pendente de autorização)*.
-
----
-
-## 🌐 Conecte-se comigo
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/arthur-rodrigues1)
-[![Gmail](https://img.shields.io/badge/Gmail-0D1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:ar8514490@gmail.com)
-
----
+## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <sub>✨ Obrigado por visitar meu perfil! Explore meus repositórios e fique à vontade para entrar em contato.</sub>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true">
+</div>
+
+---
+
+## 📫 Entre em contato
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/arthur-rodrigues1">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:ar8514490@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Enviar%20mensagem-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</div>
+
+<div align="center">
+  <br>
+  <p>⭐ Obrigado por visitar meu perfil! Fique à vontade para explorar meus projetos.</p>
 </div>
